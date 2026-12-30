@@ -1,0 +1,15 @@
+﻿# Credentials & Secrets
+.env
+*.pem
+*.key
+*.csv
+*accessKeys*
+
+# Terraform / State
+.terraform/
+*.tfstate*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
